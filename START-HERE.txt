@@ -1,0 +1,9 @@
+START HERE
+
+1. Extract this ZIP file.
+2. Open the flask_todo_app folder in VS Code.
+3. Follow the setup instructions in README.md.
+4. Run: python app.py
+5. Open: http://127.0.0.1:5000
+
+The SQLite database (tasks.db) is created automatically when app.py starts.
